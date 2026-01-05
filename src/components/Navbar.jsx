@@ -13,7 +13,7 @@ const Navbar = () => {
         {/* Logo */}
         <div className="navbar-logo">
           <Link to="/" onClick={closeMenu}>
-            <span>N</span>exora
+            <span>H</span>ash
           </Link>
         </div>
 
